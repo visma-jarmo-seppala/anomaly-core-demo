@@ -139,18 +139,20 @@ export const NetVisorDashboard = ({
         
         {/* === Notification Banner - Full Width === */}
         <div className="lg:col-span-12">
-          <div className="bg-[#f5e5e5] rounded-lg px-6 py-4 flex items-center justify-between gap-4" style={{
-          background: "#f5d6db"
+          <div className="rounded-lg px-6 py-4 flex items-center justify-between gap-4" style={{
+          background: "#feeeed",
+          border: "1px solid #ec867e"
         }}>
             <div className="flex items-center gap-4 flex-grow">
-              <div className="flex-shrink-0 w-10 h-10 bg-[#a85050] rounded-lg flex items-center justify-center" style={{
-              background: "#ad3d4e"
+              <div className="flex-shrink-0 w-10 h-10 rounded-full flex items-center justify-center" style={{
+              background: "#d32f2f"
             }}>
-                <AlertCircle className="w-6 h-6 text-white" />
+                <span className="text-white text-2xl font-bold leading-none">!</span>
               </div>
               <div>
-                <h3 className="text-base font-semibold text-gray-900 mb-0.5">Security alert - unusual transaction detected.</h3>
-                <p className="text-sm text-gray-700">Amazon.de - €247.50, please review and verify this transaction</p>
+                <h3 className="text-base font-semibold text-gray-900 mb-0.5">Security alert</h3>
+                <p className="text-sm">Unusual transaction detected: <b>Amazon.de - €247.50, 12.12.2025 04:42</b></p>
+                <p className="text-sm">Please review and verify this transaction.</p>
               </div>
             </div>
             <div className="flex items-center gap-3 flex-shrink-0">
